@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Example - Use a rasterize function when creating a raster &mdash; geocube 0.7.2.dev0 documentation</title>
+  <title>Example - Use a rasterize function when creating a raster &mdash; geocube 0.8.1.dev0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/nbsphinx-code-cells.css?v=2aa19091" />
@@ -14,7 +14,7 @@
   
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=a2717a26"></script>
+      <script src="../_static/documentation_options.js?v=2556cadf"></script>
       <script src="../_static/doctools.js?v=fd6eb6e6"></script>
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
@@ -117,7 +117,7 @@ from geocube.api.core import make_geocube
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[19]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>gdf = geopandas.read_file(geopandas.datasets.get_path(&#39;naturalearth_lowres&#39;))
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>gdf = geopandas.read_file(geopandas.datasets.get_path('naturalearth_lowres'))
 </pre></div>
 </div>
 </div>
@@ -127,10 +127,10 @@ from geocube.api.core import make_geocube
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>geo_grid = make_geocube(
     vector_data=gdf,
-    measurements=[&#39;pop_est&#39;],
+    measurements=['pop_est'],
     resolution=(-3.0, 3.0),
 )
-geo_grid[&quot;pop_est&quot;].plot()
+geo_grid["pop_est"].plot()
 </pre></div>
 </div>
 </div>
@@ -156,11 +156,11 @@ geo_grid[&quot;pop_est&quot;].plot()
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>geo_grid = make_geocube(
     vector_data=gdf,
-    measurements=[&#39;pop_est&#39;],
+    measurements=['pop_est'],
     resolution=(-3.0, 3.0),
     rasterize_function=partial(rasterize_image, all_touched=True),
 )
-geo_grid[&quot;pop_est&quot;].plot()
+geo_grid["pop_est"].plot()
 </pre></div>
 </div>
 </div>
@@ -201,7 +201,7 @@ geo_grid[&quot;pop_est&quot;].plot()
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2019-2023, Corteva Agriscience™.</p>
+    <p>&#169; Copyright 2019-2026, Vylor™.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

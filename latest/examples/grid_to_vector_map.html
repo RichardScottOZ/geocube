@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Example - Mapping Grid Data to Vector Data &mdash; geocube 0.7.2.dev0 documentation</title>
+  <title>Example - Mapping Grid Data to Vector Data &mdash; geocube 0.8.1.dev0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/nbsphinx-code-cells.css?v=2aa19091" />
@@ -14,7 +14,7 @@
   
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=a2717a26"></script>
+      <script src="../_static/documentation_options.js?v=2556cadf"></script>
       <script src="../_static/doctools.js?v=fd6eb6e6"></script>
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
@@ -123,7 +123,7 @@ from geocube.api.core import make_geocube
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[2]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>ssurgo_data = geopandas.read_file(&quot;../../test/test_data/input/soil_data_group.geojson&quot;)
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>ssurgo_data = geopandas.read_file("../../test/test_data/input/soil_data_group.geojson")
 </pre></div>
 </div>
 </div>
@@ -248,7 +248,7 @@ from geocube.api.core import make_geocube
 # best data types for this type of mapping. If your data is not integer,
 # then consider using a mapping of your data to an integer with something
 # like a categorical dtype.
-ssurgo_data[&quot;mukey&quot;] = ssurgo_data.mukey.astype(int)
+ssurgo_data["mukey"] = ssurgo_data.mukey.astype(int)
 </pre></div>
 </div>
 </div>
@@ -261,7 +261,7 @@ ssurgo_data[&quot;mukey&quot;] = ssurgo_data.mukey.astype(int)
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span>out_grid = make_geocube(
     vector_data=ssurgo_data,
-    group_by=&#39;hzdept_r&#39;,
+    group_by='hzdept_r',
     resolution=(-0.0001, 0.0001)
 )
 out_grid
@@ -542,7 +542,7 @@ grid_median.to_dataframe()
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2019-2023, Corteva Agriscience™.</p>
+    <p>&#169; Copyright 2019-2026, Vylor™.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
